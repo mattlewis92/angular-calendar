@@ -162,6 +162,7 @@
     "@scarf/scarf": "^1.1.1",
     "calendar-utils": "^0.12.5",
     "positioning": "^3.0.1",
+    "rxjs": "^7.6.0",
     "tslib": "^2.4.1"
   },
   "exports": {
