@@ -113,8 +113,10 @@
     "@typescript-eslint/eslint-plugin": "^8.33.1",
     "@typescript-eslint/parser": "^8.33.1",
     "angular-cli-ghpages": "^2.0.3",
+    "angular-draggable-droppable": "^9.0.1",
+    "angular-resizable-element": "^8.0.0",
     "angulartics2": "^12.2.0",
-    "angularx-flatpickr": "8.1.0",
+    "angularx-flatpickr": "^8.1.0",
     "bootstrap": "^5.3.7",
     "chai": "^4.3.7",
     "commitizen": "^4.2.6",
@@ -146,7 +148,7 @@
     "rrule": "^2.7.1",
     "rxjs": "^7.6.0",
     "sass": "^1.56.2",
-    "sinon": "^14.0.2",
+    "sinon": "^16.0.0",
     "sinon-chai": "^3.7.0",
     "standard-version": "^9.5.0",
     "stylelint": "^14.16.0",
@@ -162,7 +164,6 @@
     "@scarf/scarf": "^1.1.1",
     "calendar-utils": "^0.12.5",
     "positioning": "^3.0.1",
-    "rxjs": "^7.6.0",
     "tslib": "^2.4.1"
   },
   "exports": {
