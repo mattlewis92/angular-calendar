@@ -1,6 +1,6 @@
 #!/bin/sh
 . "$(dirname "$0")/_/husky.sh"
 
-npx lint-staged
-npx pretty-quick --staged
+./node_modules/.bin/lint-staged
+./node_modules/.bin/pretty-quick --staged
 
