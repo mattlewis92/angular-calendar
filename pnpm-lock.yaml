@@ -19,7 +19,7 @@ importers:
         version: 8.0.0(@angular/core@20.2.1(@angular/compiler@20.2.1)(rxjs@7.8.2)(zone.js@0.15.1))
       calendar-utils:
         specifier: ^0.12.5
-        version: 0.12.5(date-fns@4.1.0)(moment@2.30.1)
+        version: 0.12.5(date-fns@4.1.0)(luxon@3.7.2)(moment@2.30.1)
       date-fns:
         specifier: ^4.0.0
         version: 4.1.0
@@ -213,6 +213,9 @@ importers:
       lint-staged:
         specifier: ^13.1.0
         version: 13.3.0(enquirer@2.3.6)
+      luxon:
+        specifier: ^3.0.0
+        version: 3.7.2
       mocha:
         specifier: ^10.2.0
         version: 10.8.2
@@ -5296,6 +5299,10 @@ packages:
 
   lunr@2.3.9:
     resolution: {integrity: sha512-zTU3DaZaF3Rt9rhN3uBMGQD3dD2/vFQqnvZCDv4dl5iOzq2IZQqTxu90r4E5J+nP70J3ilqVCrbho2eWaeW8Ow==}
+
+  luxon@3.7.2:
+    resolution: {integrity: sha512-vtEhXh/gNjI9Yg1u4jX/0YVPMvxzHuGgCm6tC5kZyb08yjGWGnqAjGJvcXbqQR2P3MyMEFnRbpcdFS6PBcLqew==}
+    engines: {node: '>=12'}
 
   macos-release@2.5.1:
     resolution: {integrity: sha512-DXqXhEM7gW59OjZO8NIjBCz9AQ1BEMrfiOAl4AYByHCtVHRF4KoGNO8mqQeM8lRCtQe/UnJ4imO/d2HdkKsd+A==}
@@ -11264,9 +11271,10 @@ snapshots:
 
   cachedir@2.3.0: {}
 
-  calendar-utils@0.12.5(date-fns@4.1.0)(moment@2.30.1):
+  calendar-utils@0.12.5(date-fns@4.1.0)(luxon@3.7.2)(moment@2.30.1):
     optionalDependencies:
       date-fns: 4.1.0
+      luxon: 3.7.2
       moment: 2.30.1
 
   call-bind-apply-helpers@1.0.2:
@@ -13866,6 +13874,8 @@ snapshots:
       yallist: 4.0.0
 
   lunr@2.3.9: {}
+
+  luxon@3.7.2: {}
 
   macos-release@2.5.1: {}
 

@@ -21,6 +21,7 @@ import { CalendarProviderConfig } from './provide-calendar/provide-calendar.func
 
 export * from './calendar-event-title-formatter/calendar-event-title-formatter.provider';
 export * from './calendar-moment-date-formatter/calendar-moment-date-formatter.provider';
+export * from './calendar-luxon-date-formatter/calendar-luxon-date-formatter.provider';
 export * from './calendar-native-date-formatter/calendar-native-date-formatter.provider';
 export * from './calendar-angular-date-formatter/calendar-angular-date-formatter.provider';
 export * from './calendar-date-formatter/calendar-date-formatter.provider';
