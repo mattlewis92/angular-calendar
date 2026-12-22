@@ -21,6 +21,9 @@
       ],
       "angular-calendar/date-adapters/moment": [
         "./projects/angular-calendar/src/date-adapters/moment"
+      ],
+      "angular-calendar/date-adapters/luxon": [
+        "./projects/angular-calendar/src/date-adapters/luxon"
       ]
     },
     "useDefineForClassFields": false
