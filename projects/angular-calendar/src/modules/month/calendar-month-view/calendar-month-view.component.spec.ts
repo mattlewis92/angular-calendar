@@ -535,6 +535,44 @@ describe('calendarMonthView component', () => {
     ).to.equal('Sonntag');
   });
 
+  ['ltr', 'rtl'].forEach((dir) => {
+    it(`should show the badge at the start and the day number at the end of the cell in ${dir}`, () => {
+      const fixture: ComponentFixture<CalendarMonthViewComponent> =
+        TestBed.createComponent(CalendarMonthViewComponent);
+      fixture.nativeElement.setAttribute('dir', dir);
+      fixture.componentInstance.viewDate = new Date('2016-06-01');
+      fixture.componentInstance.events = [
+        {
+          start: new Date('2016-06-02'),
+          title: 'foo',
+        },
+      ];
+      fixture.componentInstance.ngOnChanges({ viewDate: {}, events: {} });
+      fixture.detectChanges();
+      document.body.appendChild(fixture.nativeElement);
+
+      const badge: HTMLElement =
+        fixture.nativeElement.querySelector('.cal-day-badge');
+      const cell: ClientRect = badge
+        .closest('.cal-cell-top')
+        .getBoundingClientRect();
+      const badgeRect: ClientRect = badge.getBoundingClientRect();
+      const dayNumberRect: ClientRect = badge.parentElement
+        .querySelector('.cal-day-number')
+        .getBoundingClientRect();
+
+      if (dir === 'rtl') {
+        expect(Math.round(cell.right - badgeRect.right)).to.equal(10);
+        expect(Math.round(dayNumberRect.left - cell.left)).to.equal(15);
+      } else {
+        expect(Math.round(badgeRect.left - cell.left)).to.equal(10);
+        expect(Math.round(cell.right - dayNumberRect.right)).to.equal(15);
+      }
+
+      fixture.destroy();
+    });
+  });
+
   it('should allow the badge total to be customised', () => {
     const fixture: ComponentFixture<CalendarMonthViewComponent> =
       TestBed.createComponent(CalendarMonthViewComponent);
